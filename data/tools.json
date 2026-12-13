@@ -1,0 +1,4360 @@
+{
+ "title": "Tools",
+ "checked": "2026-12-06",
+ "source": "https://blog.vipelex.com/tools/",
+ "categories": [
+  {
+   "name": "Payments and Billing",
+   "tools": [
+    {
+     "name": "Stripe",
+     "url": "https://stripe.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Primary rail. Best developer tooling in payments, with risk policies you must respect.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Square",
+     "url": "https://squareup.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Strong backup rail, especially if you touch in-person sales.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "PayPal",
+     "url": "https://www.paypal.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "The rail your buyers already trust. Watch the dispute exposure.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Paddle",
+     "url": "https://paddle.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Merchant of record. They carry the compliance and tax burden for digital products.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Lemon Squeezy",
+     "url": "https://www.lemonsqueezy.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Merchant of record built for courses and digital products.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "BTCPay Server",
+     "url": "https://btcpayserver.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted crypto payments. No processor can freeze what no processor controls.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Helcim",
+     "url": "https://www.helcim.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Interchange-plus pricing and human underwriting. A real backup rail for real businesses.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Braintree",
+     "url": "https://www.braintreepayments.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "PayPal's developer rail. Cards, wallets, and PayPal in one integration.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Wise Business",
+     "url": "https://wise.com/business",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Cross-border payments at honest exchange rates. Essential once clients stop being local.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Authorize.net",
+     "url": "https://www.authorize.net",
+     "tags": [
+      "Paid"
+     ],
+     "note": "The gateway the Payment Power System teaches. Pair it with your own interchange-plus merchant account and the account is yours, with stored-card tokens, recurring billing, and a fraud filter suite built in.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "NMI",
+     "url": "https://www.nmi.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Processor-agnostic gateway sold through most merchant account providers. Change processors without rebuilding checkout. NMI also owns USAePay.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Automation",
+   "tools": [
+    {
+     "name": "n8n",
+     "url": "https://n8n.io",
+     "tags": [
+      "Open Source"
+     ],
+     "note": "Open source workflow automation. Free to self-host.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Make",
+     "url": "https://www.make.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Visual automation with generous complexity per dollar. Hosted.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Zapier",
+     "url": "https://zapier.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "The widest app catalog. You pay for that width per task.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Activepieces",
+     "url": "https://www.activepieces.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The open source Zapier alternative. Younger than n8n, simpler to start.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Node-RED",
+     "url": "https://nodered.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Flow-based automation from the IoT world. Good where n8n feels heavy.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Pipedream",
+     "url": "https://pipedream.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Code-level automation with a generous free tier. For workflows that outgrow drag and drop.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Windmill",
+     "url": "https://www.windmill.dev",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Scripts become workflows and UIs. The developer's answer to n8n.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "CRM and Client Portal",
+   "tools": [
+    {
+     "name": "SuiteDash",
+     "url": "https://suitedash.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "CRM, client portal, invoicing, and file sharing in one flat-priced platform.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "HubSpot Free",
+     "url": "https://www.hubspot.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "The free tier covers a solo pipeline for a long time. Upgrades get expensive fast.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Twenty",
+     "url": "https://twenty.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Modern open source CRM. Self-host it and own your pipeline data.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "EspoCRM",
+     "url": "https://www.espocrm.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Mature, boring, reliable open source CRM. Boring is a feature.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Odoo",
+     "url": "https://www.odoo.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "CRM inside a full open source ERP. Heavy, but it replaces five subscriptions.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Attio",
+     "url": "https://attio.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "CRM built like a spreadsheet with relationships. Fast to shape around your pipeline.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Email and Sequences",
+   "tools": [
+    {
+     "name": "Emailit",
+     "url": "https://emailit.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Email sending and sequences.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Listmonk",
+     "url": "https://listmonk.app",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted newsletter and campaign manager. One binary, your server, your list.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "MailerLite",
+     "url": "https://www.mailerlite.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Solid free tier up to 1,000 subscribers. Clean automation builder.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Resend",
+     "url": "https://resend.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Developer-first transactional email. Generous free tier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Kit",
+     "url": "https://kit.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Creator-focused email with strong automations. Formerly ConvertKit.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "beehiiv",
+     "url": "https://www.beehiiv.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Newsletter platform with growth mechanics built in. Strong free tier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Brevo",
+     "url": "https://www.brevo.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Email plus SMS with a workable free tier. Formerly Sendinblue.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Mautic",
+     "url": "https://www.mautic.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted marketing automation. Your sequences, your server, no per-contact tax.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Leads and Outreach",
+   "tools": [
+    {
+     "name": "Clodura",
+     "url": "https://www.clodura.ai",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Lead database and buying-signal search.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Apollo.io",
+     "url": "https://www.apollo.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The default B2B database. Free tier is enough to validate a niche.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Hunter",
+     "url": "https://hunter.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Email finding and verification. Simple, does one job well.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Instantly",
+     "url": "https://instantly.ai",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Cold email sending with warmup and rotation handled for you.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Snov.io",
+     "url": "https://snov.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Finder, verifier, and drip campaigns in one. Credits stretch far.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ZeroBounce",
+     "url": "https://www.zerobounce.net",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Verify before you send. Bounce rates are reputation killers.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Content and Social",
+   "tools": [
+    {
+     "name": "HooperHQ",
+     "url": "https://hooperhq.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Social scheduling across channels.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Minvo",
+     "url": "https://minvo.pro",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Long-form video repurposed into clips.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Remotion",
+     "url": "https://www.remotion.dev",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Video rendered from code.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Postiz",
+     "url": "https://postiz.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source social scheduler you can self-host. The escape hatch from subscription schedulers.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "OBS Studio",
+     "url": "https://obsproject.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Recording and streaming. The industry standard costs nothing.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Buffer",
+     "url": "https://buffer.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The simplest scheduler that still works. Free tier covers three channels.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Metricool",
+     "url": "https://metricool.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Scheduling plus real analytics across platforms in one dashboard.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Money Operations",
+   "tools": [
+    {
+     "name": "GnuCash",
+     "url": "https://www.gnucash.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Double-entry books the accountant way.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Firefly III",
+     "url": "https://www.firefly-iii.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted expense tracking. Your financial data stays on your hardware.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Actual Budget",
+     "url": "https://actualbudget.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source envelope budgeting with local-first data.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Wave",
+     "url": "https://www.waveapps.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free invoicing and accounting for small operators. Hosted.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Stripe (reporting)",
+     "url": "https://stripe.com/reports",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Revenue reporting straight from the rail that collects it.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Invoice Ninja",
+     "url": "https://invoiceninja.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted invoicing with payments, quotes, and time tracking.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Zoho Books",
+     "url": "https://www.zoho.com/books/",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Full accounting with a free tier for small revenue. Grows with you.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "UsTaxes",
+     "url": "https://ustaxes.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free, open source federal tax filing that runs in your browser. Your data stays on your machine.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "IRS Free File",
+     "url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free federal filing through IRS partners if your income qualifies.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FreeTaxUSA",
+     "url": "https://www.freetaxusa.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Free federal returns with a low fee for state. A plain alternative to the big brands.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Plastiq",
+     "url": "https://www.plastiq.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Pay vendors and bills by credit card, even ones that only take ACH, wire, or check. The account is free and card payments cost 2.99%, so the float has to be worth more than the fee.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Calls and Scheduling",
+   "tools": [
+    {
+     "name": "Jitsi Meet",
+     "url": "https://meet.jit.si",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Video calls with no account, no download, no per-seat fee.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Cal.com",
+     "url": "https://cal.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source scheduling. Self-host it or use the generous free tier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Zoom",
+     "url": "https://zoom.us",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The default your clients already know. Free tier caps group calls at 40 minutes.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "TidyCal",
+     "url": "https://tidycal.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Lifetime-deal scheduling. One payment, no subscription clock.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Business Phone Line",
+   "tools": [
+    {
+     "name": "Quo (formerly OpenPhone)",
+     "url": "https://www.quo.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Business calls and texts from one local number on your phone and desktop. Business-hours routing, voicemail transcription, and an AI agent that picks up inbound calls.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Voice",
+     "url": "https://workspace.google.com/products/voice/",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Simple and cheap per seat, but it rides on top of a paid Google Workspace plan. Keep it active or the number goes with it.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Grasshopper",
+     "url": "https://grasshopper.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "A virtual number with extensions and voicemail that rings your cell. Fine for one person, light on integrations.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Vapi",
+     "url": "https://vapi.ai",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "AI voice agent that answers inbound calls from your own scripts and SOPs. One free inbound US number to test with, usage pricing after that.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Telnyx",
+     "url": "https://telnyx.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Carrier-grade numbers for about a dollar a month plus per-minute usage. The builder route: import the number into your voice agent and own the whole call flow.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Twilio",
+     "url": "https://www.twilio.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "The original programmable phone API. Nearly every voice and SMS tool integrates with it.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Security and Passwords",
+   "tools": [
+    {
+     "name": "Vaultwarden",
+     "url": "https://github.com/dani-garcia/vaultwarden",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted server that works with the Bitwarden apps.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Bitwarden",
+     "url": "https://bitwarden.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The hosted version. Solid free tier if self-hosting is not your thing.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "KeePassXC",
+     "url": "https://keepassxc.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Offline vault in a single encrypted file. No server to trust.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Aegis Authenticator",
+     "url": "https://getaegis.app",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source 2FA codes with encrypted export. Your second factor should not be hostage to one phone.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Check every business email against known breaches. Then rotate what it finds.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Tailscale",
+     "url": "https://tailscale.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Private network between your machines in minutes. Dashboards stay off the public internet.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "1Password",
+     "url": "https://1password.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Team password manager with shared vaults and travel mode.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "YubiKey",
+     "url": "https://www.yubico.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Hardware security key. The strongest second factor for email, banking, and admin accounts.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Ente Auth",
+     "url": "https://ente.com/auth/",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source two-factor app with encrypted backup and sync.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Infisical",
+     "url": "https://infisical.com",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Keeps API keys and passwords out of code and config files, with rotation and audit logs.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Identity and Access",
+   "tools": [
+    {
+     "name": "Cloudflare Zero Trust",
+     "url": "https://www.cloudflare.com/sase/",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Puts a login check in front of internal apps without a VPN. Free for small teams.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Microsoft Entra ID",
+     "url": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Microsoft's sign-in and access control. Comes with Microsoft 365.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Twingate",
+     "url": "https://www.twingate.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Zero trust remote access that replaces a traditional VPN.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "authentik",
+     "url": "https://goauthentik.io",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Self-hosted single sign-on for every app you run.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Keycloak",
+     "url": "https://www.keycloak.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source identity and access management, backed by Red Hat.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ZITADEL",
+     "url": "https://zitadel.com",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Identity platform with passkeys, audit logs, and a hosted option.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Threat Detection and Endpoint Protection",
+   "tools": [
+    {
+     "name": "Wazuh",
+     "url": "https://wazuh.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free SIEM and XDR. Watches endpoints and servers, checks file integrity, and maps alerts to PCI DSS, HIPAA, and GDPR.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Security Onion",
+     "url": "https://securityonionsolutions.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Threat hunting, network monitoring, and log management in one install.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CrowdSec",
+     "url": "https://www.crowdsec.net",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Blocks attacking IPs using signals shared by thousands of other servers.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "osquery",
+     "url": "https://osquery.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Query your computers like a database: installed apps, open ports, logged-in users.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Graylog",
+     "url": "https://graylog.org",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Central log collection and search, with alerts.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Microsoft Defender for Business",
+     "url": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Endpoint protection built for companies under 300 people.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Huntress",
+     "url": "https://www.huntress.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Managed detection and response with a human security team watching for you.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "SentinelOne",
+     "url": "https://www.sentinelone.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "AI-driven endpoint protection that can roll back ransomware damage.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CrowdStrike Falcon Go",
+     "url": "https://www.crowdstrike.com/en-us/",
+     "tags": [
+      "Paid"
+     ],
+     "note": "CrowdStrike's small business antivirus and endpoint protection bundle.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Malwarebytes",
+     "url": "https://www.malwarebytes.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Malware scanner and removal. The free version is a solid second opinion.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Vulnerability Scanning and Code Security",
+   "tools": [
+    {
+     "name": "Snyk",
+     "url": "https://snyk.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Finds vulnerable dependencies and insecure code, with fix suggestions in your pull requests.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Semgrep",
+     "url": "https://semgrep.dev",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Fast code scanner with thousands of community security rules.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Socket",
+     "url": "https://socket.dev",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Flags malicious and risky npm and PyPI packages before you install them.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Aikido Security",
+     "url": "https://www.aikido.dev",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Code, dependency, cloud, and secret scanning in one dashboard. Generous free tier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GitHub Dependabot",
+     "url": "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain",
+     "tags": [
+      "Free"
+     ],
+     "note": "Alerts on vulnerable dependencies and opens pull requests to update them.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GitGuardian",
+     "url": "https://www.gitguardian.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Finds leaked API keys and passwords in your repos and alerts you fast.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ZAP",
+     "url": "https://www.zaproxy.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free web app scanner. Point it at your own site to find common flaws.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Burp Suite",
+     "url": "https://portswigger.net/burp",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The standard tool for testing web app security. The community edition is free.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Tenable Nessus",
+     "url": "https://www.tenable.com/products/nessus",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Network vulnerability scanner. Nessus Essentials is free for a small number of devices.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "SonarQube",
+     "url": "https://www.sonarsource.com/products/sonarqube/",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Code quality and security review for many languages.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "SSL Labs",
+     "url": "https://www.ssllabs.com/ssltest/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Grades your site's HTTPS setup and shows what to fix.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Security Headers",
+     "url": "https://securityheaders.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Checks your site's security headers in one click.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "HTTP Observatory",
+     "url": "https://developer.mozilla.org/en-US/observatory",
+     "tags": [
+      "Free"
+     ],
+     "note": "Mozilla's free scan of your site's security configuration, with a score and fixes.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Firewall, DNS, and Edge Protection",
+   "tools": [
+    {
+     "name": "Cloudflare WAF",
+     "url": "https://www.cloudflare.com/products/waf/",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Web application firewall at the edge. The free plan includes DDoS protection and managed rules.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Quad9",
+     "url": "https://quad9.net",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free DNS that blocks known malicious domains. A nonprofit that does not log your IP.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "NextDNS",
+     "url": "https://nextdns.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Filtered DNS with logs and blocklists you control, on every device.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Cloudflare 1.1.1.1 for Families",
+     "url": "https://one.one.one.one/family/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free DNS that blocks malware, with an option to block adult content.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "AdGuard Home",
+     "url": "https://adguard.com/en/adguard-home/overview.html",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Network-wide ad, tracker, and malware blocking on your own hardware.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Pi-hole",
+     "url": "https://pi-hole.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Blocks ads and trackers for every device on your network.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "OPNsense",
+     "url": "https://opnsense.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source firewall and router for a dedicated box.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "BunkerWeb",
+     "url": "https://www.bunkerweb.io",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Self-hosted web application firewall in front of your sites.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ufw",
+     "url": "https://launchpad.net/ufw",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Uncomplicated Firewall, the plain front end to the Linux firewall that ships with Ubuntu. Deny incoming, allow SSH, turn it on. Ports published by Docker skip its rules, so check those separately.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "fail2ban",
+     "url": "https://github.com/fail2ban/fail2ban",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Reads your server logs and bans IPs that keep failing logins on SSH, mail, or web apps.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Wordfence",
+     "url": "https://www.wordfence.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Firewall and malware scanner for WordPress sites. Paid plans get new firewall rules and malware signatures in real time. Free users get them later.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Email Security and Deliverability",
+   "tools": [
+    {
+     "name": "MXToolbox",
+     "url": "https://mxtoolbox.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Checks DNS, SPF, DKIM, DMARC, and blocklists for your domain.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "EasyDMARC",
+     "url": "https://easydmarc.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Reads your DMARC reports and walks you to a strict policy step by step.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Postmark DMARC Digests",
+     "url": "https://dmarc.postmarkapp.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free weekly summary of who is sending email as your domain.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Postmaster Tools",
+     "url": "https://postmaster.google.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Shows your spam rate and domain reputation with Gmail.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Yahoo Sender Hub",
+     "url": "https://senders.yahooinc.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Yahoo's sender requirements, best practices, and complaint feedback.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Mail-Tester",
+     "url": "https://mail-tester.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Send a test email and get a spam score with the reasons.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Learn DMARC",
+     "url": "https://www.learndmarc.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Interactive walkthrough of how SPF, DKIM, and DMARC check a real message.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Compliance Automation and GRC",
+   "tools": [
+    {
+     "name": "CISO Assistant",
+     "url": "https://intuitem.com",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Open source GRC covering 100-plus frameworks, including ISO 27001, SOC 2, NIST CSF, and GDPR.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Comp AI",
+     "url": "https://www.trycomp.ai",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Open source compliance automation for SOC 2, ISO 27001, and HIPAA.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Probo",
+     "url": "https://www.probo.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source compliance platform for startups working toward SOC 2.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Eramba",
+     "url": "https://www.eramba.org",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "GRC platform with a free community edition for risks, controls, and audits.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Vanta",
+     "url": "https://www.vanta.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Automates evidence collection for SOC 2, ISO 27001, HIPAA, and more.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Drata",
+     "url": "https://drata.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Continuous control monitoring and audit readiness.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Secureframe",
+     "url": "https://secureframe.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Compliance automation with a team that helps you through the audit.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Sprinto",
+     "url": "https://sprinto.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Compliance automation priced for smaller companies.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Thoropass",
+     "url": "https://www.thoropass.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Compliance software and the audit itself from one vendor.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Hyperproof",
+     "url": "https://hyperproof.io",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Maps one control to many frameworks so you collect evidence once.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Frameworks and Free Guidance",
+   "tools": [
+    {
+     "name": "NIST Cybersecurity Framework 2.0",
+     "url": "https://www.nist.gov/cyberframework",
+     "tags": [
+      "Free"
+     ],
+     "note": "The common language for security programs: govern, identify, protect, detect, respond, recover.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "NIST Small Business Cybersecurity Corner",
+     "url": "https://www.nist.gov/itl/smallbusinesscyber",
+     "tags": [
+      "Free"
+     ],
+     "note": "NIST's plain-language guides written for small businesses.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CIS Critical Security Controls",
+     "url": "https://www.cisecurity.org/controls",
+     "tags": [
+      "Free"
+     ],
+     "note": "18 prioritized controls. Implementation Group 1 is the baseline every business should meet.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CISA No-Cost Cybersecurity Services",
+     "url": "https://www.cisa.gov/resources-tools/resources/no-cost-cybersecurity-services-and-tools",
+     "tags": [
+      "Free"
+     ],
+     "note": "CISA's list of free services and tools, sorted by skill level.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CISA Cyber Essentials",
+     "url": "https://www.cisa.gov/resources-tools/resources/cyber-essentials",
+     "tags": [
+      "Free"
+     ],
+     "note": "A starter kit for small business owners on building a security culture.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FTC Cybersecurity for Small Business",
+     "url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity",
+     "tags": [
+      "Free"
+     ],
+     "note": "Short FTC guides on the basics, ransomware, phishing, and vendor security.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FTC Safeguards Rule Guide",
+     "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+     "tags": [
+      "Free"
+     ],
+     "note": "Required reading if you handle customer financial information.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FTC CAN-SPAM Compliance Guide",
+     "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+     "tags": [
+      "Free"
+     ],
+     "note": "The rules for commercial email: honest headers, a real address, and a working opt-out.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "National Do Not Call Registry for Business",
+     "url": "https://telemarketing.donotcall.gov",
+     "tags": [
+      "Free"
+     ],
+     "note": "Where telemarketers get the registry to scrub call lists before dialing.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "PCI Security Standards Council",
+     "url": "https://www.pcisecuritystandards.org",
+     "tags": [
+      "Free"
+     ],
+     "note": "The card security standard and the self-assessment questionnaires merchants file.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "HHS HIPAA for Professionals",
+     "url": "https://www.hhs.gov/hipaa/for-professionals/index.html",
+     "tags": [
+      "Free"
+     ],
+     "note": "The official HIPAA privacy, security, and breach rules with guidance.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GDPR Official Text",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+     "tags": [
+      "Free"
+     ],
+     "note": "The regulation itself. Read Articles 5, 6, and 32 first.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Privacy, Consent, and Policies",
+   "tools": [
+    {
+     "name": "iubenda",
+     "url": "https://www.iubenda.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Privacy policy, cookie banner, and consent records, with script blocking until visitors agree.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Termly",
+     "url": "https://termly.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Policy generators and a consent banner for small sites.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CookieYes",
+     "url": "https://www.cookieyes.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Cookie consent banner with automatic scanning and consent logs.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CookieConsent",
+     "url": "https://cookieconsent.orestbida.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free, lightweight consent banner you add to your own site.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "TermsFeed",
+     "url": "https://www.termsfeed.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Generators for privacy policies, terms, and disclaimers.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "OneTrust",
+     "url": "https://www.onetrust.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Enterprise privacy management: consent, data mapping, and access requests.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Global Privacy Control",
+     "url": "https://globalprivacycontrol.org",
+     "tags": [
+      "Free"
+     ],
+     "note": "The browser opt-out signal that California and several other states require sites to honor.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Proton",
+     "url": "https://proton.me",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Encrypted email, calendar, drive, and VPN based in Switzerland.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Signal",
+     "url": "https://signal.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "End-to-end encrypted messaging and calls. Use it for anything sensitive.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "DeleteMe",
+     "url": "https://joindeleteme.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Removes your personal information from data broker sites.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Optery",
+     "url": "https://www.optery.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Shows which data brokers list you for free, and removes them on paid plans.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Security Awareness and Incident Response",
+   "tools": [
+    {
+     "name": "Google Phishing Quiz",
+     "url": "https://phishingquiz.withgoogle.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Eight-question quiz that teaches people to spot phishing emails.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "KnowBe4",
+     "url": "https://www.knowbe4.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Security awareness training and simulated phishing for teams.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GoPhish",
+     "url": "https://getgophish.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Run your own phishing simulation for your own staff, with their employer's written approval.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "NIST SP 800-61r3",
+     "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+     "tags": [
+      "Free"
+     ],
+     "note": "NIST's incident response guide. The base for writing your own response plan.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CISA Incident Reporting",
+     "url": "https://www.cisa.gov/report",
+     "tags": [
+      "Free"
+     ],
+     "note": "Report a cyber incident or phishing attempt to CISA.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FBI IC3",
+     "url": "https://www.ic3.gov",
+     "tags": [
+      "Free"
+     ],
+     "note": "File a report with the FBI after a cybercrime, especially wire fraud or ransomware.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "IdentityTheft.gov",
+     "url": "https://www.identitytheft.gov",
+     "tags": [
+      "Free"
+     ],
+     "note": "The FTC's step by step recovery plan after identity theft.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Analytics and Tracking",
+   "tools": [
+    {
+     "name": "Matomo",
+     "url": "https://matomo.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted analytics. The visitor data stays with you.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Plausible",
+     "url": "https://plausible.io",
+     "tags": [
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Lightweight and privacy-first. Hosted if you want it that way.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Umami",
+     "url": "https://umami.is",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Minimal self-hosted analytics. One Docker container and you are counting.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Analytics 4",
+     "url": "https://analytics.google.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "The default everyone knows. Free and powerful, in exchange for your visitor data.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "PostHog",
+     "url": "https://posthog.com",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Product analytics, session replay, and feature flags. Self-host or generous cloud tier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Fathom",
+     "url": "https://usefathom.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Privacy-first analytics with zero cookie banners required.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Dashboards and Monitoring",
+   "tools": [
+    {
+     "name": "Homepage",
+     "url": "https://gethomepage.dev",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "One dashboard page for everything you self-host.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Heimdall",
+     "url": "https://heimdall.site",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Application launcher for internal services. Simple and fast.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Uptime Kuma",
+     "url": "https://github.com/louislam/uptime-kuma",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted uptime monitoring with alerts. Know it broke before a client does.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Grafana",
+     "url": "https://grafana.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The standard for metrics dashboards. Overkill until suddenly it is not.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Netdata",
+     "url": "https://www.netdata.cloud",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Per-second server metrics with zero configuration. Install and watch.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "UptimeRobot",
+     "url": "https://uptimerobot.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Checks your sites every few minutes and alerts you when one goes down.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Sentry",
+     "url": "https://sentry.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Catches errors in your apps and shows the exact line that broke.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Healthchecks.io",
+     "url": "https://healthchecks.io",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Alerts you when a scheduled job or backup stops running.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "PC Health and Hardware Monitoring",
+   "tools": [
+    {
+     "name": "HWMonitor",
+     "url": "https://www.cpuid.com/softwares/hwmonitor.html",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Temperatures, voltages, fan speeds and power draw in one window. The Pro version adds remote monitoring and graphs.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "HWiNFO",
+     "url": "https://www.hwinfo.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The deepest sensor readout on Windows, with logging and alerts. Free for personal use. Business use needs the Pro license.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LibreHardwareMonitor",
+     "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source sensor monitor for CPU, GPU, drives and fans. The actively maintained fork of Open Hardware Monitor.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Open Hardware Monitor",
+     "url": "https://openhardwaremonitor.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The original open source monitor. Light and simple, though updates have slowed. Use LibreHardwareMonitor for newer chips.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CrystalDiskInfo",
+     "url": "https://crystalmark.info/en/software/crystaldiskinfo/",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Reads drive health (S.M.A.R.T.) and warns before a disk fails. Pair it with real backups.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Core Temp",
+     "url": "https://www.alcpu.com/CoreTemp/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Per-core CPU temperatures in the system tray, light enough to leave running all day.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CPU-Z",
+     "url": "https://www.cpuid.com/softwares/cpu-z.html",
+     "tags": [
+      "Free"
+     ],
+     "note": "Shows exactly what is in the machine: CPU, motherboard, memory speed and timings.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GPU-Z",
+     "url": "https://www.techpowerup.com/gpuz/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Graphics card details and live sensors: clocks, temperature, memory use and load.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "MSI Afterburner",
+     "url": "https://www.msi.com/Landing/afterburner/graphics-cards",
+     "tags": [
+      "Free"
+     ],
+     "note": "GPU monitoring with an on-screen overlay, plus fan curves and tuning. Works with most brands of card, not only MSI.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "OCCT",
+     "url": "https://www.ocbase.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Stress tests and monitoring in one app. Run it on a new or upgraded PC to catch instability before it costs you work.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Fan Control",
+     "url": "https://getfancontrol.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Set your own fan curves from any temperature sensor. Quieter at idle, cooler under load.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Data Analysis",
+   "tools": [
+    {
+     "name": "Google Sheets",
+     "url": "https://workspace.google.com/products/sheets/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Shared spreadsheets with QUERY, pivot tables, and Connected Sheets for bigger data.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Microsoft Excel",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/excel",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Still the analyst's first language. Power Query cleans data and PivotTables summarize it. Free on the web, paid for the desktop app.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Power BI Desktop",
+     "url": "https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi/desktop",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Free on Windows for building reports. Sharing them with a team needs a paid license.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Looker Studio",
+     "url": "https://lookerstudio.google.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free dashboards wired straight into Google Analytics, Search Console, Google Ads, and Sheets.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Tableau Public",
+     "url": "https://public.tableau.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free Tableau for learning and portfolios. Everything you save is public, so never load client data.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Metabase",
+     "url": "https://www.metabase.com",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Point it at a database and anyone on the team can ask questions without writing SQL.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "DuckDB",
+     "url": "https://duckdb.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Run SQL directly on CSV and Parquet files on your laptop. Millions of rows in seconds, nothing to install on a server.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Jupyter",
+     "url": "https://jupyter.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Notebooks that keep the code, the chart, and the explanation in one file.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "RStudio Desktop",
+     "url": "https://posit.co/downloads/",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The workbench for R. Pairs with R for Data Science on the reading list.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "KNIME Analytics Platform",
+     "url": "https://www.knime.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Drag-and-drop data workflows. Analysis you can repeat without writing code.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Orange Data Mining",
+     "url": "https://orangedatamining.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Visual data mining built for teaching. Load a file, connect boxes, see the result.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "OpenRefine",
+     "url": "https://openrefine.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Clean messy data: merge spelling variants, split columns, and fix formats in bulk.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "BigQuery Sandbox",
+     "url": "https://cloud.google.com/bigquery/docs/sandbox",
+     "tags": [
+      "Free"
+     ],
+     "note": "Google's warehouse with no card required, plus public datasets to practice SQL on.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Kaggle",
+     "url": "https://www.kaggle.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free datasets, free notebooks, and short free courses in SQL, pandas, and visualization.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Data Analytics Certificate",
+     "url": "https://grow.google/certificates/data-analytics/",
+     "tags": [
+      "Paid"
+     ],
+     "note": "A structured beginner path through spreadsheets, SQL, Tableau, and R on Coursera. Financial aid is available.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Backups and Recovery",
+   "tools": [
+    {
+     "name": "MEGA",
+     "url": "https://mega.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Encrypted cloud storage for offsite copies. 20 GB free.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GitHub (private repos)",
+     "url": "https://github.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Versioned offsite copy of your code. Private repos cost nothing.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Syncthing",
+     "url": "https://syncthing.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Continuous folder sync between your own machines. No cloud in the middle.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Restic",
+     "url": "https://restic.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Encrypted, deduplicated snapshots to any storage target. Scriptable and boring, as backups should be.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Duplicati",
+     "url": "https://duplicati.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Scheduled encrypted backups to any cloud with a web UI.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "rclone",
+     "url": "https://rclone.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Command-line sync to 70+ storage providers. The duct tape of cloud storage.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Backblaze B2",
+     "url": "https://www.backblaze.com/cloud-storage",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Low-cost offsite storage. Turn on object lock so ransomware cannot delete your backups.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Kopia",
+     "url": "https://kopia.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Encrypted, deduplicated backups with a desktop app and scheduling.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Command and Alerts",
+   "tools": [
+    {
+     "name": "Telegram Bot API",
+     "url": "https://core.telegram.org/bots",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free bot messages for alerts from your own scripts.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ntfy",
+     "url": "https://ntfy.sh",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Push notifications from any script with one HTTP call.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Gotify",
+     "url": "https://gotify.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted push notifications. One tiny server, all your alerts.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Apprise",
+     "url": "https://github.com/caronc/apprise",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "One command sends to 80+ notification services. Glue for any pipeline.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Hosting and Infrastructure",
+   "tools": [
+    {
+     "name": "Cloudflare Workers",
+     "url": "https://workers.cloudflare.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Hosts sites, forms, and small APIs. Free tier goes a long way.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Cloudflare Tunnel",
+     "url": "https://www.cloudflare.com/products/tunnel/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Publishes a self-hosted app without opening a port.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Docker",
+     "url": "https://www.docker.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Runs each self-hosted app in its own container.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "GitHub",
+     "url": "https://github.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Code, versioning, and free static hosting through Pages.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Render",
+     "url": "https://render.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Push to deploy, with no server to look after.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Hostinger VPS",
+     "url": "https://www.hostinger.com/vps-hosting",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Low-cost always-on server for automations.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Coolify",
+     "url": "https://coolify.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted platform-as-a-service. Deploy anything to your own server with a dashboard.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Netlify",
+     "url": "https://www.netlify.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Push-to-deploy static hosting with forms and functions on the free tier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Vercel",
+     "url": "https://vercel.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The default home for Next.js apps. Fast free tier, watch the bandwidth bill at scale.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Caddy",
+     "url": "https://caddyserver.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Web server with automatic HTTPS. Two-line config where nginx needs forty.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "AI Stack",
+   "tools": [
+    {
+     "name": "Claude",
+     "url": "https://claude.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "High-judgment work. Editorial, strategy, discovery prep, decision support.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Claude Code",
+     "url": "https://claude.com/claude-code",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Coding agent for the terminal and desktop. It built most of the Vipelex sites.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Gemini",
+     "url": "https://gemini.google.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Good for bulk processing and background jobs.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "ChatGPT",
+     "url": "https://chatgpt.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Mid-pipeline tasks, formatting, structured output.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Ollama",
+     "url": "https://ollama.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open models on your own hardware, private by default.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "OpenRouter",
+     "url": "https://openrouter.ai",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "One API key for every open and closed model. Pay per token, switch anytime.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LM Studio",
+     "url": "https://lmstudio.ai",
+     "tags": [
+      "Free"
+     ],
+     "note": "Run open models on your desktop with a GUI. The easiest on-ramp to local AI.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Perplexity",
+     "url": "https://www.perplexity.ai",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Search that answers with sources. Research hours become minutes.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The library of open models and datasets. Where the open AI world actually lives.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Composio",
+     "url": "https://composio.dev",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Connects AI agents to hundreds of apps with managed sign-in, so keys stay out of your prompts.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Zapier MCP",
+     "url": "https://zapier.com/mcp",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Gives Claude access to the apps you already connected in Zapier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LifeOS",
+     "url": "https://ourlifeos.ai",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Daniel Miessler's open source life operating system for Claude Code and other agents. One prompt installs it. Read what it changes before you say yes.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Spokenly",
+     "url": "https://spokenly.app",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Dictation in any app on Mac, Windows, Linux, iPhone and Android. Local Whisper models run free and offline. Bring your own API key, or pay for Pro cloud models.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Websites and Landing Pages",
+   "tools": [
+    {
+     "name": "Brizy",
+     "url": "https://www.brizy.io",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Drag-and-drop page builder. Fast pages without touching code.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "WordPress",
+     "url": "https://wordpress.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Runs half the internet. Infinite flexibility, constant maintenance.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Ghost",
+     "url": "https://ghost.org",
+     "tags": [
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Publishing plus memberships and newsletters, self-hostable. Built for writers who sell.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Hugo",
+     "url": "https://gohugo.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Static sites generated in milliseconds. Nothing to hack, nothing to patch.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Astro",
+     "url": "https://astro.build",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Modern static-first framework. Ships zero JavaScript until you ask for it.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Carrd",
+     "url": "https://carrd.co",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "One-page sites in an afternoon for almost nothing. Perfect for offer tests.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Framer",
+     "url": "https://www.framer.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Design-grade landing pages that ship straight from the canvas.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Design and Brand",
+   "tools": [
+    {
+     "name": "Canva",
+     "url": "https://www.canva.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Design for people who do not design. The free tier covers most of a small brand's needs.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Figma",
+     "url": "https://www.figma.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The professional standard for interface and asset design. Free tier is generous.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Penpot",
+     "url": "https://penpot.app",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source Figma alternative you can self-host. Your design files, your server.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Inkscape",
+     "url": "https://inkscape.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Vector editing without the Adobe subscription. Logos, icons, and print assets.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GIMP",
+     "url": "https://www.gimp.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Photo editing that costs nothing. Ugly interface, capable engine.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Photopea",
+     "url": "https://www.photopea.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Photoshop in a browser tab, including PSD files. No install, no license.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "21st.dev",
+     "url": "https://21st.dev",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Library of polished UI components that Claude can search and drop into a page.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Krita",
+     "url": "https://krita.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free painting and illustration app.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Blender",
+     "url": "https://www.blender.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free 3D modeling, animation, and video compositing.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Sweet Home 3D",
+     "url": "https://www.sweethome3d.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Draw a floor plan, place furniture, and walk the room in 3D. Runs on a computer or in the browser. The easiest one to teach a beginner.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Writing and Publishing",
+   "tools": [
+    {
+     "name": "Obsidian",
+     "url": "https://obsidian.md",
+     "tags": [
+      "Free"
+     ],
+     "note": "Linked notes in plain Markdown files you own. The second brain that cannot be discontinued.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Scrivener",
+     "url": "https://www.literatureandlatte.com/scrivener",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Book-length writing organized properly. One payment, no subscription.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Atticus",
+     "url": "https://www.atticus.io",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Formats print and ebook editions without fighting Word. Built for self-publishers.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LanguageTool",
+     "url": "https://languagetool.org",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Grammar checking you can self-host. The open alternative to Grammarly.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Grammarly",
+     "url": "https://www.grammarly.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Catches what tired eyes miss. Ignore half its style advice, keep the catches.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Hemingway Editor",
+     "url": "https://hemingwayapp.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Highlights bloated sentences until you cut them. Brutal and correct.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Calibre",
+     "url": "https://calibre-ebook.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Ebook conversion and library management. Every format to every format.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Courses and Community",
+   "tools": [
+    {
+     "name": "Podia",
+     "url": "https://www.podia.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Courses, downloads, and coaching under one roof with flat pricing.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Gumroad",
+     "url": "https://gumroad.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Sell digital products in minutes. They take a cut per sale, no monthly fee.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Skool",
+     "url": "https://www.skool.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Community plus courses plus gamification. Where paid groups live right now.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Circle",
+     "url": "https://circle.so",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Polished community platform for brands. Cleaner than a Facebook group, and you own the member list.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Discord",
+     "url": "https://discord.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free community infrastructure with roles and automation. Chaos unless you moderate it.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Moodle",
+     "url": "https://moodle.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted learning management. Institutional, dated, and completely yours.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Documents and E-Sign",
+   "tools": [
+    {
+     "name": "DocuSign",
+     "url": "https://www.docusign.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "The signature standard your clients already recognize.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "PandaDoc",
+     "url": "https://www.pandadoc.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Proposals, quotes, and signatures in one flow. Free e-sign tier exists.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Documenso",
+     "url": "https://documenso.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source DocuSign alternative. Self-host your signature flow.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Stirling PDF",
+     "url": "https://www.stirlingpdf.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Every PDF operation, self-hosted in Docker. Merge, split, sign, redact.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LibreOffice",
+     "url": "https://www.libreoffice.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The full office suite with no subscription. Opens everything Microsoft made.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "OnlyOffice",
+     "url": "https://www.onlyoffice.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Office suite with the best Microsoft format fidelity in open source.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "DocuSeal",
+     "url": "https://www.docuseal.com",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Open source e-signature you can host yourself.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Common Paper",
+     "url": "https://commonpaper.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Free standard contracts written by a committee of lawyers. NDA, services, and more.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Docassemble",
+     "url": "https://docassemble.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Builds guided interviews that fill in legal documents.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Company Foundation and Insurance",
+   "tools": [
+    {
+     "name": "Harvard Business Services",
+     "url": "https://www.delawareinc.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Delaware registered agent with a $50 yearly fee locked for the life of the company. Agent clients can add a Delaware mailing address and a forwarded Delaware phone number.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Delaware Division of Corporations",
+     "url": "https://corp.delaware.gov",
+     "tags": [
+      "Free"
+     ],
+     "note": "The source of truth for a Delaware entity. Check your status and pay the annual tax with the state directly, no reseller markup.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "IRS EIN Online",
+     "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+     "tags": [
+      "Free"
+     ],
+     "note": "An EIN is free from the IRS. Anyone charging you for one is charging you to fill out a form.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ERGO NEXT Insurance",
+     "url": "https://www.nextinsurance.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Small-business insurance quoted and bought online in minutes, backed by Munich Re. Pick the business class that matches where most of your revenue comes from.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Insureon",
+     "url": "https://www.insureon.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Online agency that shops several carriers at once. Get a second quote before you bind any policy.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Coalition",
+     "url": "https://www.coalitioninc.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Cyber insurance with active risk monitoring. Read the exclusions before you rely on it.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "At-Bay",
+     "url": "https://www.at-bay.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Cyber and tech errors and omissions insurance for small businesses.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Lattice",
+     "url": "https://lattice.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "People management for teams: reviews, goals, and engagement surveys. Priced per seat with a $4,000 yearly minimum, so it fits once you have staff to manage.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "SEO and Research",
+   "tools": [
+    {
+     "name": "Google Search Console",
+     "url": "https://search.google.com/search-console",
+     "tags": [
+      "Free"
+     ],
+     "note": "What Google actually sees on your site. Free and non-negotiable.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Bing Webmaster Tools",
+     "url": "https://www.bing.com/webmasters",
+     "tags": [
+      "Free"
+     ],
+     "note": "The other index. Ten minutes of setup for traffic most people ignore.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Ahrefs",
+     "url": "https://ahrefs.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "The serious backlink and keyword database. The free webmaster tier covers your own site.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Semrush",
+     "url": "https://www.semrush.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Full-suite SEO and competitor intelligence. Expensive, comprehensive.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Screaming Frog",
+     "url": "https://www.screamingfrog.co.uk/seo-spider/",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Crawls your site like a search engine would. Free up to 500 URLs.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Ubersuggest",
+     "url": "https://neilpatel.com/ubersuggest/",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Keyword research on a budget. Lifetime pricing beats every subscription rival.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "AnswerThePublic",
+     "url": "https://answerthepublic.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Visualizes the questions people type into search. Content ideas straight from demand.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Trends",
+     "url": "https://trends.google.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "See whether a search is growing, seasonal, or dying before you write for it.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "AlsoAsked",
+     "url": "https://alsoasked.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The follow-up questions Google shows for a search. Each one is a section heading waiting to be written.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Rich Results Test",
+     "url": "https://search.google.com/test/rich-results",
+     "tags": [
+      "Free"
+     ],
+     "note": "Checks your structured data so reviews, FAQs, and events can show up in search results.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Yoast SEO",
+     "url": "https://yoast.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The standard SEO plugin for WordPress. Titles, sitemaps, and schema without writing code.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Organic Leads and Local Search",
+   "tools": [
+    {
+     "name": "Google Business Profile",
+     "url": "https://www.google.com/business/",
+     "tags": [
+      "Free"
+     ],
+     "note": "The listing behind Google Maps and the local results. Claim it first. For a local business it is often the biggest free lead source there is.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Bing Places for Business",
+     "url": "https://www.bingplaces.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "The Bing and Microsoft maps listing. Imports from your Google profile in a few clicks.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Apple Business",
+     "url": "https://business.apple.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Claim your location on Apple Maps with your logo, hours, and photos. Every iPhone uses Apple Maps by default.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Tally",
+     "url": "https://tally.so",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Lead forms that look good with no code, with a generous free tier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Formbricks",
+     "url": "https://formbricks.com",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Open source forms and surveys you can self-host, so lead data stays on your server.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Typebot",
+     "url": "https://typebot.com",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Conversational lead capture that asks one question at a time. Self-hostable.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Paid Ads and PPC",
+   "tools": [
+    {
+     "name": "Google Ads",
+     "url": "https://ads.google.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Search ads catch people at the moment they ask. Start with exact match keywords and a small daily cap.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Keyword Planner",
+     "url": "https://ads.google.com/home/tools/keyword-planner/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Search volume and bid estimates from Google itself. Free inside a Google Ads account.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Ads Editor",
+     "url": "https://ads.google.com/home/tools/ads-editor/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Desktop app for bulk edits offline. Review every change before you post it.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Microsoft Advertising",
+     "url": "https://ads.microsoft.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Search ads on Bing, Yahoo, and DuckDuckGo. Imports your Google campaigns, and the clicks are often cheaper.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Meta Ads Manager",
+     "url": "https://www.facebook.com/business/tools/ads-manager",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Facebook and Instagram ads. Interest targeting and lookalikes when nobody is searching for you yet.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LinkedIn Ads",
+     "url": "https://business.linkedin.com/advertise/ads",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Expensive clicks, precise job-title targeting. Worth it when one client is worth thousands.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Tag Manager",
+     "url": "https://marketingplatform.google.com/about/tag-manager/",
+     "tags": [
+      "Free"
+     ],
+     "note": "One container for conversion tags. Load ad pixels only after the visitor consents.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Meta Ad Library",
+     "url": "https://www.facebook.com/ads/library/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Every active ad on Facebook and Instagram, searchable by advertiser.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Google Ads Transparency Center",
+     "url": "https://adstransparency.google.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "The ads any advertiser runs across Google Search, YouTube, and Display.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "SpyFu",
+     "url": "https://www.spyfu.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The keywords competitors bid on and roughly what they spend.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Optmyzr",
+     "url": "https://www.optmyzr.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "PPC management for people running several accounts. Rules, audits, and alerts before budgets leak.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Video and Audio",
+   "tools": [
+    {
+     "name": "DaVinci Resolve",
+     "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Hollywood-grade editing and color, free. The paid tier is a one-time purchase.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "CapCut",
+     "url": "https://www.capcut.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Fastest path from clip to platform-ready short. Auto-captions included.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Descript",
+     "url": "https://www.descript.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Edit video by editing the transcript. Changes how fast you can cut talking-head content.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Audacity",
+     "url": "https://www.audacityteam.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Audio recording and cleanup, free forever. Every podcast started here.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "HandBrake",
+     "url": "https://handbrake.fr",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Compress and convert video for any target. Set a preset, feed it files.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FFmpeg",
+     "url": "https://ffmpeg.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The command-line engine inside every video tool you have ever used.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ElevenLabs",
+     "url": "https://elevenlabs.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Voice synthesis that passes the ear test. Narration without a booth.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Fish Audio",
+     "url": "https://fish.audio",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Text to speech and voice cloning with a large voice library, emotion control and an API. Free tier, paid plans for more generation. Clone only voices you have permission to use.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Meld Studio",
+     "url": "https://meldstudio.co",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Streaming and recording studio for Windows and macOS. Multistream, record in 4K, and clip as you go. The app is free. Paid plans add AI-built overlays.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Kdenlive",
+     "url": "https://kdenlive.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Full open source video editor with multi-track timelines and effects.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Riverside",
+     "url": "https://riverside.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Records remote interviews in high quality on each guest's own device.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "StreamYard",
+     "url": "https://streamyard.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Browser-based live streaming to several platforms at once.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Auphonic",
+     "url": "https://auphonic.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Automatic audio leveling and noise cleanup for podcasts and video.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FL Studio",
+     "url": "https://www.image-line.com/fl-studio/",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Music production workstation with a fast pattern and piano roll workflow. One-time purchase with free lifetime updates. The trial runs without a time limit but cannot reopen saved projects.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Customer Support",
+   "tools": [
+    {
+     "name": "tawk.to",
+     "url": "https://www.tawk.to",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free live chat. They sell hired agents, not the software.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "Chatwoot",
+     "url": "https://www.chatwoot.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source live chat and shared inbox. Self-host the whole support desk.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Crisp",
+     "url": "https://crisp.chat",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Chat, shared inbox, and knowledge base with a workable free tier.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FreeScout",
+     "url": "https://freescout.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Self-hosted Help Scout clone. A real ticket system on a five-dollar server.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Zammad",
+     "url": "https://zammad.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open source ticketing that consolidates email, chat, and social into one queue.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Help Scout",
+     "url": "https://www.helpscout.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Support that feels like plain email to the customer. Clean and humane.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Accessibility and Site Quality",
+   "tools": [
+    {
+     "name": "WAVE",
+     "url": "https://wave.webaim.org",
+     "tags": [
+      "Free"
+     ],
+     "note": "Paste a URL, see every accessibility error highlighted in place. Start here.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "axe DevTools",
+     "url": "https://www.deque.com/axe/",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "The accessibility engine behind most automated testing, in your browser console.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Lighthouse",
+     "url": "https://developer.chrome.com/docs/lighthouse",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Performance, accessibility, and SEO scores built into Chrome. Run it before every ship.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "NVDA",
+     "url": "https://www.nvaccess.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The free Windows screen reader. Test your site the way blind users actually experience it.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "WebAIM Contrast Checker",
+     "url": "https://webaim.org/resources/contrastchecker/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Check any color pair against WCAG standards in seconds.",
+     "used_by_vipelex": true
+    },
+    {
+     "name": "PageSpeed Insights",
+     "url": "https://pagespeed.web.dev",
+     "tags": [
+      "Free"
+     ],
+     "note": "Google's read on your real-world speed. Slow pages lose customers and rankings both.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ADA.gov Web Guidance",
+     "url": "https://www.ada.gov/resources/web-guidance/",
+     "tags": [
+      "Free"
+     ],
+     "note": "The Justice Department's plain-language guidance on website accessibility under the ADA.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "WCAG 2.2 Quick Reference",
+     "url": "https://www.w3.org/WAI/WCAG22/quickref/",
+     "tags": [
+      "Free"
+     ],
+     "note": "The full accessibility standard as a filterable checklist.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Game Engines",
+   "tools": [
+    {
+     "name": "Godot",
+     "url": "https://godotengine.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Light, fast and MIT licensed with no royalties. GDScript or C#. The best free pick for 2D and solid for 3D.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Unity",
+     "url": "https://unity.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "C# engine strong in mobile, 2D, 3D and indie work. Personal is free under a revenue cap; Pro is paid.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Unreal Engine",
+     "url": "https://www.unrealengine.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Top-tier 3D with C++ and Blueprints visual scripting. Free to use, with a 5% royalty on a game's gross revenue past $1 million.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GameMaker",
+     "url": "https://gamemaker.io",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Beginner-friendly 2D engine. Free for non-commercial use; selling a game needs a paid license.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Defold",
+     "url": "https://defold.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free, lightweight engine with Lua scripting. Good for 2D, mobile and web games.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Bevy",
+     "url": "https://bevy.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Code-first engine in Rust. Suits programmers who like building everything in code.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Roblox Studio",
+     "url": "https://create.roblox.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Build in Luau for Roblox's built-in audience and earn through its revenue share. The players skew young, so design for them.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "RPG Maker",
+     "url": "https://www.rpgmakerweb.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Make classic RPGs with little or no code. One-time purchase per version.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GDevelop",
+     "url": "https://gdevelop.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "No-code event system for 2D and simple 3D games. Open source, with paid cloud plans.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Construct 3",
+     "url": "https://www.construct.net",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Browser-based 2D engine with visual event sheets. Subscription, with a limited free version.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Phaser",
+     "url": "https://phaser.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "JavaScript framework for 2D browser games. Runs anywhere the web runs.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LÖVE",
+     "url": "https://love2d.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Small Lua framework for 2D games. Great for learning and game jams.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "MonoGame",
+     "url": "https://monogame.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "C# framework used to ship games like Stardew Valley. You write more yourself and control everything.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Stride",
+     "url": "https://www.stride3d.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free C# 3D engine with a full editor, MIT licensed.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "O3DE",
+     "url": "https://o3de.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Open 3D Engine, Apache 2.0 licensed and run under the Linux Foundation. Heavy, aimed at large 3D projects.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Ren'Py",
+     "url": "https://www.renpy.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The standard engine for visual novels, scripted in a simple Python-based language.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "PICO-8",
+     "url": "https://www.lexaloffle.com/pico-8.php",
+     "tags": [
+      "Paid"
+     ],
+     "note": "A fantasy console with tight limits on size and color. The limits push you to finish small games. One-time purchase.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "3D Modeling, Sculpting and Rigging",
+   "tools": [
+    {
+     "name": "Blender",
+     "url": "https://www.blender.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Modeling, sculpting, UVs, rigging and animation in one app. The Bevel modifier, Boolean cuts and normal-map baking cover most game asset detail, engraving included.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Blender Manual",
+     "url": "https://docs.blender.org/manual/en/latest/",
+     "tags": [
+      "Free"
+     ],
+     "note": "The official docs. Search here before you search YouTube.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Blender Studio",
+     "url": "https://studio.blender.org",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Official courses and real production files from the Blender team. The membership funds Blender development.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Blender Guru",
+     "url": "https://www.youtube.com/@blenderguru",
+     "tags": [
+      "Free"
+     ],
+     "note": "Home of the Donut series, the standard free beginner path through modeling, texturing and rendering.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Mixamo",
+     "url": "https://www.mixamo.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free auto-rigging and a large library of character animations. Needs an Adobe account.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Auto-Rig Pro",
+     "url": "https://superhivemarket.com/products/auto-rig-pro",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Paid Blender add-on for fast character rigs that export cleanly to game engines.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "BoxCutter and HardOps",
+     "url": "https://superhivemarket.com/products/boxcutter",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Paid Blender add-ons for hard-surface modeling from the same team. BoxCutter draws cuts onto a model; HardOps handles bevels, booleans and cleanup.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ZBrush",
+     "url": "https://www.maxon.net/en/zbrush",
+     "tags": [
+      "Paid"
+     ],
+     "note": "The industry standard for high-detail sculpting. Subscription through Maxon.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Nomad Sculpt",
+     "url": "https://nomadsculpt.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Full sculpting on an iPad or Android tablet. One-time purchase.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Blockbench",
+     "url": "https://www.blockbench.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free low-poly and blocky model editor with built-in texture painting. Great for stylized games.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "MagicaVoxel",
+     "url": "https://ephtracy.github.io",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free voxel art editor and renderer.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Marmoset Toolbag",
+     "url": "https://marmoset.co/toolbag/",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Fast texture baking and portfolio-quality renders of game assets.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Game Art, Textures and Pixel Art",
+   "tools": [
+    {
+     "name": "Adobe Substance 3D",
+     "url": "https://www.adobe.com/products/substance3d.html",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Painter is the standard for PBR texturing and fine detail like engraving; Designer builds procedural materials. Subscription, or a Steam license.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ArmorPaint",
+     "url": "https://armorpaint.org",
+     "tags": [
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Low-cost alternative to Substance Painter. The source is open; the ready-built app costs a small one-time fee.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Material Maker",
+     "url": "https://www.materialmaker.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free node-based procedural materials, built on Godot.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Quixel Megascans",
+     "url": "https://quixel.com/megascans",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Photoscanned surfaces and 3D assets, now distributed through Fab. Check each asset's price and license.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Aseprite",
+     "url": "https://www.aseprite.org",
+     "tags": [
+      "Paid"
+     ],
+     "note": "The favorite tool for pixel art and sprite animation. Cheap one-time purchase.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LibreSprite",
+     "url": "https://libresprite.github.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free fork of the last open-source version of Aseprite.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Pixelorama",
+     "url": "https://orama-interactive.itch.io/pixelorama",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free pixel art editor made with Godot, with animation and tilemap support.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Piskel",
+     "url": "https://www.piskelapp.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free pixel art and sprite editor that runs in the browser.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Spine",
+     "url": "https://esotericsoftware.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "2D skeletal animation for game characters, with runtimes for the major engines.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Game Audio",
+   "tools": [
+    {
+     "name": "Reaper",
+     "url": "https://www.reaper.fm",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Full audio workstation with a long free evaluation and a cheap license for individuals and small studios.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LMMS",
+     "url": "https://lmms.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free music production with a piano roll, synths and a beat editor.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Bfxr",
+     "url": "https://www.bfxr.net",
+     "tags": [
+      "Free"
+     ],
+     "note": "Retro sound effects from sliders: jumps, coins, hits and explosions.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "jsfxr",
+     "url": "https://sfxr.me",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Browser version of sfxr for instant 8-bit sound effects.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "ChipTone",
+     "url": "https://sfbgames.itch.io/chiptone",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free retro sound effect maker with more control than sfxr.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "BeepBox",
+     "url": "https://www.beepbox.co",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Write chiptune music in the browser and share it as a link.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Bosca Ceoil",
+     "url": "https://boscaceoil.net",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "A simple music maker for people who have never written music.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "FMOD",
+     "url": "https://www.fmod.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Adaptive game audio middleware. Free indie license under a budget limit.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Wwise",
+     "url": "https://www.audiokinetic.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Industry-standard game audio middleware. Free for small budgets, then licensed per project.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Freesound",
+     "url": "https://freesound.org",
+     "tags": [
+      "Free"
+     ],
+     "note": "Huge library of Creative Commons sound effects. Licenses vary clip by clip.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Sonniss Game Audio GDC Bundle",
+     "url": "https://sonniss.com/gameaudiogdc",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free yearly bundles of professional sound effects, royalty-free for commercial use.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Game Code, Version Control and Planning",
+   "tools": [
+    {
+     "name": "Visual Studio Code",
+     "url": "https://code.visualstudio.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free editor that fits Godot, web games and general scripting.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Visual Studio Community",
+     "url": "https://visualstudio.microsoft.com/vs/community/",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free for individuals and small teams. The standard IDE for Unity C# and Unreal C++.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "JetBrains Rider",
+     "url": "https://www.jetbrains.com/rider/",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Excellent C# and C++ IDE for Unity and Unreal. Free for non-commercial use, paid for commercial work.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Git LFS",
+     "url": "https://git-lfs.com",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Keeps large binary assets out of normal Git history. GitHub's free LFS quota is small, so watch storage and bandwidth.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GitHub gitignore templates",
+     "url": "https://github.com/github/gitignore",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Ready-made ignore files for Unity, Unreal and Godot projects.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GitHub Actions",
+     "url": "https://github.com/features/actions",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "CI minutes are free for public repos and limited for private ones.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GameCI",
+     "url": "https://game.ci",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Free CI/CD for Unity on GitHub Actions: build, test and deploy on every push.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "godot-ci",
+     "url": "https://github.com/abarichello/godot-ci",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Docker image and CI setup that exports Godot games automatically.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Unity Version Control",
+     "url": "https://unity.com/features/version-control",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Formerly Plastic SCM. Handles big binary files well and is free for small teams.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Perforce P4",
+     "url": "https://www.perforce.com/products/p4",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Formerly Helix Core. The industry standard for large Unreal projects, free for small teams.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "awesome-gamedev",
+     "url": "https://github.com/Calinou/awesome-gamedev",
+     "tags": [
+      "Free"
+     ],
+     "note": "A huge curated list of free game dev tools and assets.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "awesome-godot",
+     "url": "https://github.com/Calinou/awesome-godot",
+     "tags": [
+      "Free"
+     ],
+     "note": "Curated Godot plugins, templates, tutorials and open-source games.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "awesome-unity",
+     "url": "https://github.com/RyanNielson/awesome-unity",
+     "tags": [
+      "Free"
+     ],
+     "note": "Curated Unity assets, tools and tutorials.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Trello",
+     "url": "https://trello.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Boards for tracking game tasks and bugs. The free tier covers a solo dev.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Notion",
+     "url": "https://www.notion.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "A good home for the game design doc, with a free tier for personal use.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Levels, Assets and Game Publishing",
+   "tools": [
+    {
+     "name": "Tiled",
+     "url": "https://www.mapeditor.org",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "The standard free 2D tilemap editor, with importers for most engines.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "LDtk",
+     "url": "https://ldtk.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Modern 2D level editor from the lead developer of Dead Cells. Clean auto-tiling and entity layers.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "TrenchBroom",
+     "url": "https://trenchbroom.github.io",
+     "tags": [
+      "Free",
+      "Open Source"
+     ],
+     "note": "Fast brush-based editor for blocking out 3D levels.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Unity ProBuilder",
+     "url": "https://docs.unity3d.com/Packages/com.unity.probuilder@6.0/manual/index.html",
+     "tags": [
+      "Free"
+     ],
+     "note": "Block out and model levels inside Unity.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Kenney",
+     "url": "https://kenney.nl",
+     "tags": [
+      "Free"
+     ],
+     "note": "Thousands of free CC0 game assets: 2D, 3D, UI and audio.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Poly Haven",
+     "url": "https://polyhaven.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free CC0 textures, HDRIs and models.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Blendkit",
+     "url": "https://www.blendkit.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Formerly BlenderKit. Models and materials right inside Blender, with a free library plus paid plans.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "OpenGameArt",
+     "url": "https://opengameart.org",
+     "tags": [
+      "Free"
+     ],
+     "note": "Community library of free game art and audio. Check each item's license.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Unity Asset Store",
+     "url": "https://assetstore.unity.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Free and paid assets, tools and templates for Unity.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Fab",
+     "url": "https://www.fab.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Epic's asset store, which replaced the Unreal Marketplace. Free assets every month.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Godot Asset Library",
+     "url": "https://godotengine.org/asset-library/asset",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free plugins, scripts and demos for Godot.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "itch.io",
+     "url": "https://itch.io",
+     "tags": [
+      "Free"
+     ],
+     "note": "Publish and sell indie games, and you set the revenue share. Also hosts game jams and free and paid assets.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Steamworks",
+     "url": "https://partner.steamgames.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Publishing on Steam. A $100 fee per game, which Valve pays back once the game earns $1,000.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Game Jolt",
+     "url": "https://gamejolt.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Indie game hosting and community, another free storefront next to itch.io.",
+     "used_by_vipelex": false
+    }
+   ]
+  },
+  {
+   "name": "Learning Game Dev",
+   "tools": [
+    {
+     "name": "Godot Docs",
+     "url": "https://docs.godotengine.org",
+     "tags": [
+      "Free"
+     ],
+     "note": "Official Godot docs with a step-by-step first 2D and 3D game.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Unity Learn",
+     "url": "https://learn.unity.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free official Unity courses, from first project to junior programmer.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Unreal Engine Learning",
+     "url": "https://dev.epicgames.com/community/unreal-engine/learning",
+     "tags": [
+      "Free"
+     ],
+     "note": "Free official Unreal courses and tutorials from Epic.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GDQuest",
+     "url": "https://www.gdquest.com",
+     "tags": [
+      "Free",
+      "Paid"
+     ],
+     "note": "Godot tutorials and courses, with plenty free.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Brackeys",
+     "url": "https://www.youtube.com/@Brackeys",
+     "tags": [
+      "Free"
+     ],
+     "note": "Clear, beginner-friendly video tutorials, now covering Godot as well as Unity.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Catlike Coding",
+     "url": "https://catlikecoding.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "Deep written Unity and Godot tutorials on rendering, movement and procedural systems.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Game Programming Patterns",
+     "url": "https://gameprogrammingpatterns.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "A free online book on the code patterns games run on: game loop, components, state and more.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "GameDev.tv",
+     "url": "https://www.gamedev.tv",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Project-based courses for Unity, Unreal, Godot and Blender.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Ludum Dare",
+     "url": "https://ldjam.com",
+     "tags": [
+      "Free"
+     ],
+     "note": "A long-running game jam: make a game from scratch in a weekend, then get feedback.",
+     "used_by_vipelex": false
+    },
+    {
+     "name": "Humble Bundle",
+     "url": "https://www.humblebundle.com",
+     "tags": [
+      "Paid"
+     ],
+     "note": "Pay-what-you-want bundles of games, books, courses and software, with a share going to charity. Watch for game dev bundles of asset packs and engine courses before you buy any one of them alone.",
+     "used_by_vipelex": false
+    }
+   ]
+  }
+ ]
+}

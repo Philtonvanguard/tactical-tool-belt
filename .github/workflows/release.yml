@@ -1,0 +1,27 @@
+# Push a tag such as v2.0.0 and this builds every format and attaches it to a new release.
+# It runs on Windows so the PDF uses the same fonts as the checked copy.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -X utf8 build.py
+      - run: test -s dist/tactical-tool-belt.pdf
+      - run: |
+          gh release create "$GITHUB_REF_NAME" dist/* --title "Tactical Tool Belt ${GITHUB_REF_NAME#v}" \
+            --notes "Pick a format below. The PDF is best for a computer or printing, and the EPUB is best for phones and e-readers. [CHANGELOG.md](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/CHANGELOG.md) lists what changed."
+        env:
+          GH_TOKEN: ${{ github.token }}

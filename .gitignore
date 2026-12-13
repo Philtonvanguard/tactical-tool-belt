@@ -1,0 +1,8 @@
+# The private import working folder (raw PDF text) never ships
+_import/
+# Built files go in GitHub Releases, not in the source tree
+dist/
+__pycache__/
+.venv/
+.env
+*.pdf
