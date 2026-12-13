@@ -2434,6 +2434,17 @@
      ],
      "note": "Dictation in any app on Mac, Windows, Linux, iPhone and Android. Local Whisper models run free and offline. Bring your own API key, or pay for Pro cloud models.",
      "used_by_vipelex": false
+    },
+    {
+     "name": "Orkas",
+     "url": "https://github.com/Orkas-AI/Orkas",
+     "tags": [
+      "Free",
+      "Paid",
+      "Open Source"
+     ],
+     "note": "Local-first desktop workspace that coordinates AI agents to turn project files into research briefs and document drafts.",
+     "used_by_vipelex": false
     }
    ]
   },
